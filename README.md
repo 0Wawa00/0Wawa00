@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm 0Wawa00 👋
 
-<!--
-**0Wawa00/0Wawa00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Agent Application Developer** with 1 year of engineering experience at a major tech company.
 
-Here are some ideas to get you started:
+I focus on building practical, production-ready LLM and agent-powered applications—turning model capabilities into reliable workflows and tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Focus:** AI Agent applications, tool use, and workflow orchestration
+- 🌱 **Exploring:** Multi-agent collaboration & evaluation
+
+
+#### 📊 GitHub Stats
+
+![0Wawa00's GitHub stats](https://github-readme-stats.vercel.app/api?username=0Wawa00&show_icons=true&hide_border=true)
